@@ -1,0 +1,5 @@
+Collecting blinker
+  Downloading blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+Installing collected packages: blinker
+Successfully installed blinker-1.9.0
